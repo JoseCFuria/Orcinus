@@ -1,0 +1,6 @@
+module Pods_OrcinusApp_OrcinusAppTests {
+  umbrella header "Pods-OrcinusApp-OrcinusAppTests-umbrella.h"
+
+  export *
+  module * { export * }
+}

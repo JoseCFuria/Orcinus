@@ -1,0 +1,6 @@
+module Pods_OrcinusApp {
+  umbrella header "Pods-OrcinusApp-umbrella.h"
+
+  export *
+  module * { export * }
+}
