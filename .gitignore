@@ -1,0 +1,29 @@
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# React Native / Metro
+.expo/
+.expo-shared/
+.DS_Store
+*.log
+
+# iOS
+OrcinusApp/ios/build/
+OrcinusApp/ios/DerivedData/
+OrcinusApp/ios/Pods/
+OrcinusApp/ios/*.xcworkspace/
+OrcinusApp/ios/OrcinusApp.xcodeproj/project.xcworkspace/
+
+# Android
+OrcinusApp/android/.gradle/
+OrcinusApp/android/app/build/
+OrcinusApp/android/build/
+
+# Misc
+.env*
+.idea/
+.vscode/
+
